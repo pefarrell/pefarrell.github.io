@@ -89,20 +89,14 @@ title: Publications
   <span class="pub-authors">P. E. Farrell, M. He, K. Hu and G. Zhang</span>
   <span class="pub-venue"><em>SIAM Journal on Scientific Computing</em>, 2026. <a class="pub-link" href="https://arxiv.org/abs/2603.12134">arXiv:2603.12134</a></span>
 </li>
-<li class="pub" id="andrews2025b">
-  <span class="pub-num">[108]</span>
-  <span class="pub-title"><a href="https://doi.org/10.1016/j.camwa.2026.09.012">Conservative and dissipative discretisations of multi-conservative ODEs and GENERIC systems</a></span>
-  <span class="pub-authors">B. D. Andrews and P. E. Farrell</span>
-  <span class="pub-venue"><em>Computers and Mathematics with Applications</em>, 2026. <a class="pub-link" href="https://doi.org/10.1016/j.camwa.2026.09.012">doi:10.1016/j.camwa.2026.09.012</a></span>
-</li>
 <li class="pub" id="carrillo2025">
-  <span class="pub-num">[107]</span>
+  <span class="pub-num">[108]</span>
   <span class="pub-title"><a href="https://arxiv.org/abs/2508.10744">A kinetic theory approach to ordered fluids</a></span>
   <span class="pub-authors">J. A. Carrillo, P. E. Farrell, A. Medaglia and U. Zerbinati</span>
   <span class="pub-venue"><em>Multiscale Modelling and Simulation</em>, 2026. <a class="pub-link" href="https://arxiv.org/abs/2508.10744">arXiv:2508.10744</a></span>
 </li>
 <li class="pub" id="brubeck2025b">
-  <span class="pub-num">[106]</span>
+  <span class="pub-num">[107]</span>
   <span class="pub-title"><a href="https://doi.org/10.1090/mcom/4252">Fast solvers for the high-order FEM simplicial de Rham complex</a></span>
   <span class="pub-authors">P. D. Brubeck, P. E. Farrell, R. C. Kirby and C. Parker</span>
   <span class="pub-venue"><em>Mathematics of Computation</em>, 2026. <a class="pub-link" href="https://doi.org/10.1090/mcom/4252">doi:10.1090/mcom/4252</a></span>
@@ -111,6 +105,12 @@ title: Publications
 
 <h2 id="published">Published</h2>
 <ol class="pub-list">
+<li class="pub" id="andrews2025b">
+  <span class="pub-num">[106]</span>
+  <span class="pub-title"><a href="https://doi.org/10.1016/j.camwa.2026.09.012">Conservative and dissipative discretisations of multi-conservative ODEs and GENERIC systems</a></span>
+  <span class="pub-authors">B. D. Andrews and P. E. Farrell</span>
+  <span class="pub-venue"><em>Computers and Mathematics with Applications</em> <strong>224</strong>:1–23, 2026. <a class="pub-link" href="https://doi.org/10.1016/j.camwa.2026.09.012">doi:10.1016/j.camwa.2026.09.012</a></span>
+</li>
 <li class="pub" id="farrell2026">
   <span class="pub-num">[105]</span>
   <span class="pub-title"><a href="https://doi.org/10.1137/25M1805710">Computing multiple solutions of systems of nonlinear equations with deflation</a></span>
@@ -121,7 +121,7 @@ title: Publications
   <span class="pub-num">[104]</span>
   <span class="pub-title"><a href="https://doi.org/10.1108/HFF-04-2026-0598">Topology optimisation of transient turbulent compressible flow</a></span>
   <span class="pub-authors">D. Hayashi Alonso, P. E. Farrell, J. R. Meneghini and E. C. N. Silva</span>
-  <span class="pub-venue"><em>International Journal of Numerical Methods for Heat and Fluid Flow</em>, 2026. <a class="pub-link" href="https://doi.org/10.1108/HFF-04-2026-0598">doi:10.1108/HFF-04-2026-0598</a></span>
+  <span class="pub-venue"><em>International Journal of Numerical Methods for Heat and Fluid Flow</em> <strong>36</strong>(12):4509–4534, 2026. <a class="pub-link" href="https://doi.org/10.1108/HFF-04-2026-0598">doi:10.1108/HFF-04-2026-0598</a></span>
 </li>
 <li class="pub" id="farrell2026a">
   <span class="pub-num">[103]</span>
@@ -748,4 +748,4 @@ title: Publications
 </script>
 <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
-<p class="pub-updated">Last updated 2026-11-26.</p>
+<p class="pub-updated">Last updated 2026-11-30.</p>

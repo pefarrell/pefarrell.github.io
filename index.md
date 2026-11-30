@@ -67,17 +67,18 @@ I am always looking for talented PhD students and postdocs. Members of my group 
 
 <p>2027-03-15: I will host <a href="https://web.pdx.edu/~gjay/">Jay Gopalakrishnan</a> of Portland State University for a sabbatical, funded by a Leverhulme Visiting Professorship.</p>
 
-<p>2026-12-01: I will host <a href="https://scholar.google.com/citations?user=gF4LThAAAAAJ&hl=en">Qingyu Wu</a> for several months. Qingyu is a PhD student at Peking University, supervised by <a href="http://www.befem.cn/">Jun Hu</a>.</p>
+<p>2027-01-15: I will host <a href="https://scholar.google.com/citations?user=gF4LThAAAAAJ&hl=en">Qingyu Wu</a> for several months. Qingyu is a PhD student at Peking University, supervised by <a href="http://www.befem.cn/">Jun Hu</a>.</p>
 
-<p>2026-11-30: I will co-organise the second meeting of the <a href="https://ems-tag-mixtures.github.io/">European Mathematical Society topical activity group on mixtures</a> at the <a href="https://www.cirm-math.com/">Centre International de Rencontres Mathématiques</a>, alongside
+<h2 id="news">News</h2>
+
+<p>2026-11-30: I co-organised the second meeting of the <a href="https://ems-tag-mixtures.github.io/">European Mathematical Society topical activity group on mixtures</a> at the <a href="https://www.cirm-math.com/">Centre International de Rencontres Mathématiques</a>, alongside
 <a href="https://chercheurs.lille.inria.fr/ccances/">Clément Cancès</a>,
 <a href="https://team.inria.fr/matherials/team-members/virginie-ehrlacher-galland/">Virginie Ehrlacher</a>, and
 <a href="https://www.numerik.mathematik.uni-mainz.de/prof-dr-maria-lukacova-medvidova/">Mária Lukáčová-Medviďová</a>.
 </p>
 
-<p>2026-11-27: I will give a Heilbronn (departmental) colloquium in <a href="https://www.maths.manchester.ac.uk/">the Department of Mathematics of the University of Manchester</a>.</p>
 
-<h2 id="news">News</h2>
+<p>2026-11-27: I gave a Heilbronn (departmental) colloquium in <a href="https://www.maths.manchester.ac.uk/">the Department of Mathematics of the University of Manchester</a>.</p>
 
 <p>2026-11-25: A new paper is up on arXiv about <a href="https://arxiv.org/abs/2611.34410">a structure-preserving finite element method for the 2D MHD-α turbulence system</a>, with
 <a href="https://sites.google.com/view/mingdonghe/home/">Mingdong He</a>
