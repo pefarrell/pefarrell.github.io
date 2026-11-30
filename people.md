@@ -471,6 +471,16 @@ title: People
 </div>
 
 <div class="person">
+  <a href="{{site.url}}/images/li.jpg"><img src="{{site.url}}/images/thumbs/li.jpg" alt="Shiyuan Li"/></a>
+  <div>
+    <strong>Shiyuan Li</strong><br/>
+    2024 Part B project on the MMath course.<br/>
+    Home institution: University of Oxford.<br/>
+    Next step: a PhD at the <a href="https://www.seismolab.caltech.edu/">Seismological Laboratory</a> at Caltech.
+  </div>
+</div>
+
+<div class="person">
   <a href="{{site.url}}/images/randriatsitoaina.jpg"><img src="{{site.url}}/images/thumbs/randriatsitoaina.jpg" alt="Sebastien Randriatsitoaina"/></a>
   <div>
     <strong>Sebastien Randriatsitoaina</strong><br/>
