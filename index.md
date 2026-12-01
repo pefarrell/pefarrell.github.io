@@ -37,6 +37,12 @@ I am always looking for talented PhD students and postdocs. Members of my group 
 
 <h2 id="forthcoming">Forthcoming</h2>
 
+<p>2028-03-20: I will co-organise a workshop on <a href="https://www.esi.ac.at/events/e643/">Advances in Mixture Models in Physics and Biology</a> at the Erwin Schrödinger Institute in Vienna, Austria, alongside
+<a href="https://www.tuwien.at/en/mg/asc/juengel">Ansgar Jüngel</a>,
+<a href="https://www.karlin.mff.cuni.cz/~malek/new-OBJ/index.php?title=Josef_M%C3%A1lek">Josef Málek</a>, and
+<a href="https://corsidilaurea.uniroma1.it/en/lecturer/7a7d06a420540012b7a05933f3ff5d9894d88775ce37de02f29bedca">Gabriella Puppo</a>.
+The workshop is an event of the <a href="https://ems-tag-mixtures.github.io/">European Mathematical Society topical activity group on mixtures</a>.</p>
+
 <p>2027-08-30: I am on the program committee for <a href="https://www.enumath2027.eu/">the European Conference on Numerical Mathematics and Advanced Applications (ENUMATH)</a> in Padova, Italy.</p>
 
 <p>2027-06-06: I will co-organise the <a href="https://ems-masc.cuni.cz/">EMS School on Mathematical Modelling, Numerical Analysis, and Scientific Computing</a> in Kácov, Czechia. The speakers this year will be
