@@ -49,16 +49,6 @@ title: People
 </div>
 
 
-## Postdoctoral research associates
-
-<div class="person">
-  <a href="{{site.url}}/images/brubeck.jpg"><img src="{{site.url}}/images/thumbs/brubeck.jpg" alt="Pablo Brubeck"/></a>
-  <div>
-    <strong>Pablo Brubeck</strong><br/>
-    Funded on EPSRC grant <a href="https://gow.epsrc.ukri.org/NGBOViewGrant.aspx?GrantRef=EP/W026163/1">SysGenX: Composable software generation for system-level simulation at Exascale</a> and by UKRI grant UKRI/ST/B000495/1.
-  </div>
-</div>
-
 ## DPhil students
 
 <div class="person">
@@ -288,9 +278,9 @@ title: People
 <div class="person">
   <a href="{{site.url}}/images/brubeck.jpg"><img src="{{site.url}}/images/thumbs/brubeck.jpg" alt="Pablo Brubeck"/></a>
   <div>
-    <strong>Pablo Brubeck</strong><br/>
+    <strong><a class="iwantyoubold" href="https://github.com/pbrubeck">Pablo Brubeck</a></strong><br/>
     Thesis: <a href="{{site.url}}/files/theses/brubeck.pdf">Optimal complexity and robust multigrid methods for high-order FEM</a>. DPhil viva: 2023-02-15.<br/>
-    Next step: a postdoctoral research associate position with me.
+    Next step: a postdoctoral research associate position with me, then a postdoc with <a href="https://www.imperial.ac.uk/people/colin.cotter">Colin Cotter</a> at Imperial College London.
   </div>
 </div>
 
@@ -333,6 +323,15 @@ title: People
 </div>
 
 ## Postdoctoral alumni
+<div class="person">
+  <a href="{{site.url}}/images/brubeck.jpg"><img src="{{site.url}}/images/thumbs/brubeck.jpg" alt="Pablo Brubeck"/></a>
+  <div>
+    <strong><a class="iwantyoubold" href="https://github.com/pbrubeck">Pablo Brubeck</a></strong><br/>
+    Funded on EPSRC grant <a href="https://gow.epsrc.ukri.org/NGBOViewGrant.aspx?GrantRef=EP/W026163/1">SysGenX: Composable software generation for system-level simulation at Exascale</a> and by UKRI grant UKRI/ST/B000495/1.<br/>
+    Next step: a postdoc with <a href="https://www.imperial.ac.uk/people/colin.cotter">Colin Cotter</a> at Imperial College London.
+  </div>
+</div>
+
 <div class="person">
   <a href="{{site.url}}/images/betteridge.jpg"><img src="{{site.url}}/images/thumbs/betteridge.jpg" alt="Jack Betteridge"/></a>
   <div>
