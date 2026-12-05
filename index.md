@@ -75,6 +75,8 @@ The workshop is an event of the <a href="https://ems-tag-mixtures.github.io/">Eu
 
 <p>2027-01-15: I will host <a href="https://scholar.google.com/citations?user=gF4LThAAAAAJ&hl=en">Qingyu Wu</a> for several months. Qingyu is a PhD student at Peking University, supervised by <a href="http://www.befem.cn/">Jun Hu</a>.</p>
 
+<p>2027-01-11: Rebecca Maver and Maggie McCarthy will attend the <a href="https://icms.ac.uk/activities/workshop/gcwam2027/">Global Community for Women in Applied Mathematics 2027 (GCWAM 2027)</a> at the ICMS in Edinburgh, Scotland. Maggie will speak in the numerical analysis minisymposium.</p>
+
 <h2 id="news">News</h2>
 
 <p>2026-11-30: Alexander Van-Brunt, Kars Knook, and Lenka Košárková spoke at the second meeting of the <a href="https://ems-tag-mixtures.github.io/">European Mathematical Society topical activity group on mixtures</a> at the <a href="https://www.cirm-math.com/">Centre International de Rencontres Mathématiques</a> in Marseille, France.</p>
