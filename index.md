@@ -77,12 +77,14 @@ The workshop is an event of the <a href="https://ems-tag-mixtures.github.io/">Eu
 
 <p>2027-01-11: Rebecca Maver and Maggie McCarthy will attend the <a href="https://icms.ac.uk/activities/workshop/gcwam2027/">Global Community for Women in Applied Mathematics 2027 (GCWAM 2027)</a> at the ICMS in Edinburgh, Scotland. Maggie will speak in the numerical analysis minisymposium.</p>
 
+<p>2026-12-10: <a href="https://sites.google.com/view/mingdonghe/home">Mingdong He</a> will give an invited talk at the <a href="https://univ-cotedazur.fr/laboratoires/laboratoire-jean-alexandre-dieudonne-ljad">Laboratoire Jean Alexandre Dieudonné</a>, Université Côte d’Azur, in Nice, France, hosted by <a href="https://math.univ-cotedazur.fr/u/frapetti/">Francesca Rapetti</a>.</p>
+
 <h2 id="news">News</h2>
 
-<p>2026-11-30: Alexander Van-Brunt, Kars Knook, and Lenka Košárková spoke at the second meeting of the <a href="https://ems-tag-mixtures.github.io/">European Mathematical Society topical activity group on mixtures</a> at the <a href="https://www.cirm-math.com/">Centre International de Rencontres Mathématiques</a> in Marseille, France.
+<p>2026-11-30: Alexander Van-Brunt, Kars Knook, and Lenka Košárková spoke at the <a href="https://conferences.cirm-math.fr/3623.html">second meeting of the European Mathematical Society topical activity group on mixtures</a> at the Centre International de Rencontres Mathématiques in Marseille, France.
 Many thanks to <a href="https://www.oriel.ox.ac.uk/">Oriel College</a> for helping Alexander and Kars attend.</p>
 
-<p>2026-11-30: I co-organised the second meeting of the <a href="https://ems-tag-mixtures.github.io/">European Mathematical Society topical activity group on mixtures</a> at the <a href="https://www.cirm-math.com/">Centre International de Rencontres Mathématiques</a>, alongside
+<p>2026-11-30: I co-organised the <a href="https://conferences.cirm-math.fr/3623.html">second meeting of the European Mathematical Society topical activity group on mixtures</a> at the Centre International de Rencontres Mathématiques in Marseille, France, alongside
 <a href="https://chercheurs.lille.inria.fr/ccances/">Clément Cancès</a>,
 <a href="https://team.inria.fr/matherials/team-members/virginie-ehrlacher-galland/">Virginie Ehrlacher</a>, and
 <a href="https://www.numerik.mathematik.uni-mainz.de/prof-dr-maria-lukacova-medvidova/">Mária Lukáčová-Medviďová</a>.
