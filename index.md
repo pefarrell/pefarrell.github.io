@@ -43,6 +43,8 @@ I am always looking for talented PhD students and postdocs. Members of my group 
 <a href="https://corsidilaurea.uniroma1.it/en/lecturer/7a7d06a420540012b7a05933f3ff5d9894d88775ce37de02f29bedca">Gabriella Puppo</a>.
 The workshop is an event of the <a href="https://ems-tag-mixtures.github.io/">European Mathematical Society topical activity group on mixtures</a>.</p>
 
+<p>2027-09-12: I will give a plenary talk at the <a href="https://www.math.sk/alg2027">ALGORITMY 2027</a> conference in Podbanské, Slovakia.</p>
+
 <p>2027-08-30: I am on the program committee for <a href="https://www.enumath2027.eu/">the European Conference on Numerical Mathematics and Advanced Applications (ENUMATH)</a> in Padova, Italy.</p>
 
 <p>2027-06-06: I will co-organise the <a href="https://ems-masc.cuni.cz/">EMS School on Mathematical Modelling, Numerical Analysis, and Scientific Computing</a> in Kácov, Czechia. The speakers this year will be
@@ -77,9 +79,9 @@ The workshop is an event of the <a href="https://ems-tag-mixtures.github.io/">Eu
 
 <p>2027-01-11: Rebecca Maver and Maggie McCarthy will attend the <a href="https://icms.ac.uk/activities/workshop/gcwam2027/">Global Community for Women in Applied Mathematics 2027 (GCWAM 2027)</a> at the ICMS in Edinburgh, Scotland. Maggie will speak in the numerical analysis minisymposium.</p>
 
-<p>2026-12-10: <a href="https://sites.google.com/view/mingdonghe/home">Mingdong He</a> will give an invited talk at the <a href="https://univ-cotedazur.fr/laboratoires/laboratoire-jean-alexandre-dieudonne-ljad">Laboratoire Jean Alexandre Dieudonné</a>, Université Côte d’Azur, in Nice, France, hosted by <a href="https://math.univ-cotedazur.fr/u/frapetti/">Francesca Rapetti</a>.</p>
-
 <h2 id="news">News</h2>
+
+<p>2026-12-10: <a href="https://sites.google.com/view/mingdonghe/home">Mingdong He</a> gave a seminar at the <a href="https://univ-cotedazur.fr/laboratoires/laboratoire-jean-alexandre-dieudonne-ljad">Laboratoire Jean Alexandre Dieudonné</a>, Université Côte d’Azur, in Nice, France, hosted by <a href="https://math.univ-cotedazur.fr/u/frapetti/">Francesca Rapetti</a>.</p>
 
 <p>2026-11-30: Alexander Van-Brunt, Kars Knook, and Lenka Košárková spoke at the <a href="https://conferences.cirm-math.fr/3623.html">second meeting of the European Mathematical Society topical activity group on mixtures</a> at the Centre International de Rencontres Mathématiques in Marseille, France.
 Many thanks to <a href="https://www.oriel.ox.ac.uk/">Oriel College</a> for helping Alexander and Kars attend.</p>
