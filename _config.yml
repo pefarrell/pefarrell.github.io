@@ -15,6 +15,9 @@ github:
 
 logo: images/profile.jpg
 
+# Address of the visitor log (see ~/git/website-visitors). Nothing is recorded while this is empty.
+visitor_log: "https://website-visitors.website-visitors.workers.dev/hit"
+
 # Exclude from processing.
 # The following items will not be processed, by default.
 # Any item listed under the `exclude:` key here will be automatically added to

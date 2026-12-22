@@ -1,9 +1,17 @@
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-64044933-1"></script>
+{% if site.visitor_log contains "https:" and jekyll.environment == "production" %}
+<!-- Visitor log: no cookies or visitor IDs. Records network organisation, country, page and referring site; IP addresses are not stored. -->
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'UA-64044933-1');
+  (function () {
+    function send(path, click) {
+      if (navigator.webdriver) return;
+      navigator.sendBeacon("{{ site.visitor_log }}", JSON.stringify({ p: path, r: document.referrer, c: click }));
+    }
+    send(location.pathname, 0);
+    // Record which PDFs are opened from the site.
+    document.addEventListener("click", function (e) {
+      var a = e.target.closest && e.target.closest("a[href]");
+      if (a && a.host === location.host && /\.pdf$/i.test(a.pathname)) send(a.pathname, 1);
+    });
+  })();
 </script>
+{% endif %}
