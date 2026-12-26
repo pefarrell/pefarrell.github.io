@@ -118,7 +118,7 @@ and
 
 <p>2026-10-08: I hosted <a href="https://lorenzopareschi.blogspot.com/">Lorenzo Pareschi</a> for an out-of-term <a href="https://www.maths.ox.ac.uk/node/81647">Computational Mathematics & Applications Seminar</a>.
   <figure>
-  <img src="{{site.url}}/images/pareschi-seminar-20261008.jpg" alt="High Table lunch at Balliol College with Lorenzo Pareschi, 2026-10-08."/>
+  <img loading="lazy" src="{{site.url}}/images/pareschi-seminar-20261008.jpg" alt="High Table lunch at Balliol College with Lorenzo Pareschi, 2026-10-08."/>
   </figure>
 </p>
 
@@ -165,7 +165,7 @@ and
 
 <p>2026-07-27: I gave <b>an invited section lecture at the <a class="iwantyoubold" href="https://www.icm2026.org/event/ac193975-5d24-4628-8c30-ddb23de19a8b/speakers">International Congress of Mathematicians</a></b>, in Section 15: Numerical Analysis and Scientific Computing, in Philadelphia, USA.
   <figure>
-  <img src="{{site.url}}/images/icm-20260727.jpg" alt="Talking at the 2026 ICM in Philadelphia."/>
+  <a href="{{site.url}}/images/icm-20260727.jpg"><img loading="lazy" src="{{site.url}}/images/thumbs/icm-20260727.jpg" alt="Talking at the 2026 ICM in Philadelphia."/></a>
   <figcaption>Thanks to <a href="https://dcn.nat.fau.eu/enrique-zuazua/">Enrique Zuazua</a> for the photo.</figcaption>
   </figure>
 </p>
@@ -260,7 +260,7 @@ attended the
 
 <p>2026-05-23: I have <b>been awarded the <a class="iwantyoubold" href="https://www.universityofgalway.ie/about-us/news-and-events/news-archive/2026/may/university-of-galway-celebrates-2026-alumni-award-honourees-at-annual-gala">2026 Alumni Award for Engineering, Science and Technology by the University of Galway</a></b>!
   <figure>
-  <img src="{{site.url}}/images/galway-alumni-award-20260523.jpg" alt="2026 Alumni Award for Science, Engineering, and Technology from the University of Galway."/>
+  <a href="{{site.url}}/images/galway-alumni-award-20260523.jpg"><img loading="lazy" src="{{site.url}}/images/thumbs/galway-alumni-award-20260523.jpg" alt="2026 Alumni Award for Science, Engineering, and Technology from the University of Galway."/></a>
   </figure>
 </p>
 
@@ -392,7 +392,7 @@ Update: accepted in Applications in Engineering Science.
 
 <p>2025-11-27: It was nice to meet William Hague and Roger Penrose on the occasion of the Chancellor's visit to the Mathematical Institute.
   <figure>
-  <img src="{{site.url}}/images/penrose-hague-20251127.jpg" alt="Talking with Roger Penrose, William Hague, Jon Chapman, 2025-11-27."/>
+  <a href="{{site.url}}/images/penrose-hague-20251127.jpg"><img loading="lazy" src="{{site.url}}/images/thumbs/penrose-hague-20251127.jpg" alt="Talking with Roger Penrose, William Hague, Jon Chapman, 2025-11-27."/></a>
   </figure></p>
 
 <p>2025-11-24: Welcome to <a href="https://cemse.kaust.edu.sa/profiles/stefano-zampini">Stefano Zampini</a>! Stefano is a Research Scientist at the King Abdullah University of Science and Technology (KAUST). He is here for a week-long research visit.</p>
@@ -417,18 +417,18 @@ in Edinburgh, UK.</p>
 
 <p>2025-10-22: I presided at a guest night dinner at Oriel College for the first time.
   <figure>
-  <img src="{{site.url}}/images/first-presiding-at-guest-night-20251022.jpg" alt="High table dinner at Oriel College, 2025-10-22."/>
+  <a href="{{site.url}}/images/first-presiding-at-guest-night-20251022.jpg"><img loading="lazy" src="{{site.url}}/images/thumbs/first-presiding-at-guest-night-20251022.jpg" alt="High table dinner at Oriel College, 2025-10-22."/></a>
   </figure>
 </p>
 
 <p>2025-10-17: Our <a href="https://borisandrews.github.io/reading-group/">finite element reading group</a> resumes with the beginning of term. With researchers from my group and <a href="https://kaibohu.github.io/">Kaibo Hu</a>, we have a good crowd!</p>
   <figure>
-  <img src="{{site.url}}/images/reading-group-20251017.jpg" alt="Reading group attendees, 2025-10-17."/>
+  <a href="{{site.url}}/images/reading-group-20251017.jpg"><img loading="lazy" src="{{site.url}}/images/thumbs/reading-group-20251017.jpg" alt="Reading group attendees, 2025-10-17."/></a>
   </figure>
 
 <p>2025-10-16: It is twenty years since I won the <a href="https://www.ria.ie/grants-awards/prizes/hamilton-prize-in-mathematics/">Hamilton Prize from the Royal Irish Academy</a>. I met <a href="https://en.wikipedia.org/wiki/Steven_Weinberg">Steven Weinberg</a>!
   <figure>
-  <a href="{{site.url}}/images/hamilton-prize-photo-20051016.jpg"><img src="{{site.url}}/images/thumbs/hamilton-prize-photo-20051016.jpg" alt="Meeting Steven Weinberg at the Hamilton Prize ceremony, 2005-10-16."/></a>
+  <a href="{{site.url}}/images/hamilton-prize-photo-20051016.jpg"><img loading="lazy" src="{{site.url}}/images/thumbs/hamilton-prize-photo-20051016.jpg" alt="Meeting Steven Weinberg at the Hamilton Prize ceremony, 2005-10-16."/></a>
   </figure></p>
 
 <p>2025-10-16: I gave a <a href="https://www.ucl.ac.uk/~ucahalk/UCL_Colloquium.html">departmental colloquium at University College London</a>.</p>
@@ -569,7 +569,7 @@ organised by <a href="https://ioannispapapadopoulos.github.io/">Ioannis Papadopo
 
 <p>2025-03-07: A new paper is up on arXiv about <a href="https://arxiv.org/abs/2503.05674">multiple solutions of the Grad-Shafranov equations in the MAST-U tokamak</a>, with <a href="https://scholar.google.com/citations?user=x5UzeL8AAAAJ&hl=en">Kamran Pentland</a>, <a href="https://scholar.google.com/citations?user=TJjZjWQAAAAJ&hl=en">Nicola Amorisco</a>, and <a href="https://scholar.google.co.uk/citations?user=gSR84cAAAAAJ&hl=en">Chris Ham</a> of the UK Atomic Energy Authority. We demonstrate that the Grad-Shafranov equations with free boundary conditions permit multiple solutions in realistic tokamak configurations of MAST-U. Update: accepted in Nuclear Fusion.</p>
   <figure>
-  <img src="{{site.url}}/images/mastu.png" alt="Two solutions of the Grad-Shafranov equations in MAST-U."/>
+  <img loading="lazy" src="{{site.url}}/images/mastu.png" alt="Two solutions of the Grad-Shafranov equations in MAST-U."/>
   <figcaption>Separatrices of two distinct solutions (red and blue) for the same Grad-Shafranov equations in MAST-U.</figcaption>
   </figure>
 
@@ -612,13 +612,13 @@ organised by <a href="https://ioannispapapadopoulos.github.io/">Ioannis Papadopo
 <p>2024-09-20: I hosted <a href="https://cemse.kaust.edu.sa/people/person/daniele-boffi">Daniele Boffi</a> for an out-of-term seminar on eigenvalue problems.</p>
 <p>2024-09-16: I hosted the <a href="https://www.firedrakeproject.org/firedrake_24.html">Firedrake 2024 user meeting</a> in Oxford, UK. Here is a picture of my current and former students and postdocs who attended.
   <figure>
-  <img src="{{site.url}}/images/firedrake24_students.jpg" alt="Picture of Patrick Farrell, surrounded by current and former students and postdocs."/>
+  <a href="{{site.url}}/images/firedrake24_students.jpg"><img loading="lazy" src="{{site.url}}/images/thumbs/firedrake24_students.jpg" alt="Picture of Patrick Farrell, surrounded by current and former students and postdocs."/></a>
   </figure>
 </p>
 <p>2024-09-15: I will serve on the prize committee for the <a href="https://people.cs.uchicago.edu/~ridg/prizes/langtangenprize.pdf">Langtangen Prize</a> on the foundations of numerical simulation technology.</p>
 <p>2024-08-13: A new paper is up on arXiv about <a href="https://arxiv.org/abs/2408.17390">high-order discretizations for the Stokes-Onsager-Stefan-Maxwell equations describing multicomponent flow</a>, with Aaron Baier-Reinio. Update: accepted in SISC.
   <figure>
-  <img src="{{site.url}}/images/sosm-2024-09.png" alt=""/>
+  <a href="{{site.url}}/images/sosm-2024-09.png"><img loading="lazy" src="{{site.url}}/images/thumbs/sosm-2024-09.jpg" alt=""/></a>
   <figcaption>A simulation of a device for the microfluidic mixing of benzene and cyclohexane. The volume is coloured by the mole fraction of benzene, and its isosurfaces are shown. Streamlines of the benzene velocity field are also displayed.</figcaption>
   </figure>
   </p>
@@ -785,14 +785,14 @@ organised by <a href="https://ioannispapapadopoulos.github.io/">Ioannis Papadopo
 <p>2021-02-15: A new paper is up on arXiv about <a href="https://arxiv.org/abs/2102.06347">analysis of ferronematic liquid crystals in one dimension</a>, with <a href="https://www.strath.ac.uk/staff/majumdarapalaprofessor/">Apala Majumdar</a>, <a href="https://pureportal.strath.ac.uk/en/persons/james-dalby">James Dalby</a>, and Jingmin Xia. Update: accepted in SIAP.</p>
 <p>2021-02-05: A new paper is up on arXiv about <a href="https://arxiv.org/abs/2102.02539">discretising the Mori model of electrodiffusion and water movement in brain tissue</a>, with <a href="https://www.simula.no/people/ada">Ada Ellingsrud</a>, <a href="https://marierognes.org/">Marie Rognes</a>, and Nicolas Boullé. Update: accepted in Mathematical Medicine and Biology.</p>
 <p>2021-02-02: A new paper is up on arXiv about <a href="https://arxiv.org/abs/2102.00129">a new model and discretisation for smectic-A liquid crystals</a>, with Jingmin Xia, <a href="https://sites.tufts.edu/softmattertheory/">Tim Atherton</a>, and <a href="https://www.math.mun.ca/~smaclachlan/">Scott MacLachlan</a>. Here's a video of a double screw dislocation arising in a simulation of a focal conic domain. The video shows the zero isosurfaces of the density variation, which are coloured by height to aid depth perception. Update: nominated as an editor's suggestion in Physical Review Letters.</p>
-<p><iframe width="560" height="315" src="https://www.youtube.com/embed/DUwuqhkNFxc" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>
+<p><iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/DUwuqhkNFxc" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>
 <p>2021-01-21: I gave a talk in the new <a href="https://staff.ul.ie/natalia/inaf">Irish Numerical Analysis Forum</a>.</p>
 <p>2021-01-14: I am attending the online <a href="https://ccfe.ukaea.uk/excalibur-computing-project-will-sharpen-understanding-of-plasma-behaviour/">UKAEA ExCALIBUR-NEPTUNE</a> kickoff meeting to design a new code to simulate the turbulent edge of a plasma in a tokamak reactor.</p>
 
 <h2 id="2020">2020</h2>
 <p>2020-11-24: I am organising a workshop on <a href="https://excalibur-genx.github.io/community-workshop/00_schedule.html">Planning for exascale continuum mechanics software</a>, with Jack Betteridge and <a href="https://www.imperial.ac.uk/people/david.ham">David Ham</a>. This is part of our <a href="https://gow.epsrc.ukri.org/NGBOViewGrant.aspx?GrantRef=EP/V001493/1">ExCALIBUR working group</a>.</p>
 <p>2020-11-17: A new paper is up on arXiv about <a href="https://arxiv.org/abs/2011.08802">multigrid methods for phase field modelling of multivariant martensitic formation</a>, with <a href="http://www.karlin.mff.cuni.cz/~tumak3am/">Karel Tůma</a>, <a href="https://scholar.google.co.uk/citations?user=9xxR6moAAAAJ&hl=en">Mohsen Rezaee-Hajidehi</a>, <a href="https://www2.karlin.mff.cuni.cz/~hron/">Jaroslav Hron</a>, and <a href="http://bluebox.ippt.pan.pl/~sstupkie/">Stanislaw Stupkiewicz</a>. Update: accepted in CMAME. Here's a video of the microstructure evolution in a pseudoelastic CuAlNi single crystal during nano-indentation.</p>
-<p><iframe width="560" height="315" src="https://www.youtube.com/embed/MqtsP-f4KSI" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>
+<p><iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/MqtsP-f4KSI" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>
 <p>2020-11-15: The <a href="https://www.cityu.edu.hk/node/93911">HKIAS International Conference on Mathematical Analysis and its Applications</a> has been rescheduled. Update: deferred (again) due to the coronavirus pandemic.</p>
 <p>2020-11-06: A new paper is up on arXiv about <a href="https://arxiv.org/abs/2011.03024">discretisations and solvers for anisothermal implicitly-constituted non-Newtonian flows</a>, with Alexei Gazca and <a href="http://people.maths.ox.ac.uk/suli/">Endre Süli</a>. Update: accepted in Mathematics of Computation.</p>
 <p>2020-10-19: Congratulations to Alexei Gazca for passing his DPhil viva! Thanks to <a href="https://www.math.uh.edu/~molshan/">Maxim Olshanskii</a> and <a href="http://people.maths.ox.ac.uk/carrillo/">José Carrillo</a> for serving as examiners.</p>
@@ -930,7 +930,7 @@ organised by <a href="https://ioannispapapadopoulos.github.io/">Ioannis Papadopo
 <p>2015-08-13: I collected the Wilkinson prize at ICIAM 2015 in Beijing today. Thanks again to NAG, ANL and NPL.</p>
 
   <figure>
-  <img src="{{site.url}}/images/wilkinsonprize.jpg" alt="Wilkinson Prize ceremony 2015."/>
+  <a href="{{site.url}}/images/wilkinsonprize.jpg"><img loading="lazy" src="{{site.url}}/images/thumbs/wilkinsonprize.jpg" alt="Wilkinson Prize ceremony 2015."/></a>
   <figcaption>The ceremony for the Wilkinson Prize at ICIAM 2015.</figcaption>
   </figure>
 
