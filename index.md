@@ -428,7 +428,7 @@ in Edinburgh, UK.</p>
 
 <p>2025-10-16: It is twenty years since I won the <a href="https://www.ria.ie/grants-awards/prizes/hamilton-prize-in-mathematics/">Hamilton Prize from the Royal Irish Academy</a>. I met <a href="https://en.wikipedia.org/wiki/Steven_Weinberg">Steven Weinberg</a>!
   <figure>
-  <img src="{{site.url}}/images/hamilton-prize-20051016.png" alt="Meeting Steven Weinberg at the Hamilton Prize ceremony, 2005-10-16."/>
+  <a href="{{site.url}}/images/hamilton-prize-photo-20051016.jpg"><img src="{{site.url}}/images/thumbs/hamilton-prize-photo-20051016.jpg" alt="Meeting Steven Weinberg at the Hamilton Prize ceremony, 2005-10-16."/></a>
   </figure></p>
 
 <p>2025-10-16: I gave a <a href="https://www.ucl.ac.uk/~ucahalk/UCL_Colloquium.html">departmental colloquium at University College London</a>.</p>
