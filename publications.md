@@ -7,6 +7,12 @@ title: Publications
 
 <h2 id="in-review">In review</h2>
 <ol class="pub-list">
+<li class="pub" id="brubeck2026a">
+  <span class="pub-num">[122]</span>
+  <span class="pub-title">Fast solvers for Galerkin time stepping</span>
+  <span class="pub-authors">P. D. Brubeck, C. J. Cotter, P. E. Farrell, R. C. Kirby and S. P. MacLachlan</span>
+  <span class="pub-venue">2026. </span>
+</li>
 <li class="pub" id="farrell2026c">
   <span class="pub-num">[121]</span>
   <span class="pub-title"><a href="https://arxiv.org/abs/2611.34410">Structure-preserving finite element method for the 2D MHD-$\alpha$ turbulence system</a></span>
@@ -748,4 +754,4 @@ title: Publications
 </script>
 <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
-<p class="pub-updated">Last updated 2026-11-30.</p>
+<p class="pub-updated">Last updated 2027-01-02.</p>

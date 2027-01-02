@@ -10,7 +10,7 @@ I am a [Professor](https://www.maths.ox.ac.uk/people/patrick.farrell) in the
 group](https://www.maths.ox.ac.uk/groups/numerical-analysis) of the Mathematical Institute of the
 University of Oxford, and a Tutorial Fellow at [Oriel
 College](https://www.oriel.ox.ac.uk/people/dr-patrick-farrell),
-Oxford. For 2025 and 2026 I am also the Donatio Universitatis Carolinæ Chair at the
+Oxford. I am also an Honorary Visiting Professor at the
 <a href="https://www.mff.cuni.cz/en">Faculty of Mathematics and Physics</a> at Charles University in Prague.
 
 I work on the numerical
@@ -80,6 +80,8 @@ The workshop is an event of the <a href="https://ems-tag-mixtures.github.io/">Eu
 <p>2027-01-11: Rebecca Maver and Maggie McCarthy will attend the <a href="https://icms.ac.uk/activities/workshop/gcwam2027/">Global Community for Women in Applied Mathematics 2027 (GCWAM 2027)</a> at the ICMS in Edinburgh, Scotland. Maggie will speak in the numerical analysis minisymposium.</p>
 
 <h2 id="news">News</h2>
+
+<p>2027-01-01: I began as an Honorary Visiting Professor at the <a href="https://www.mff.cuni.cz/en">Faculty of Mathematics and Physics</a> at Charles University in Prague, following two years as the Donatio Universitatis Carolinæ Chair.</p>
 
 <p>2026-12-10: <a href="https://sites.google.com/view/mingdonghe/home">Mingdong He</a> gave a seminar at the <a href="https://univ-cotedazur.fr/laboratoires/laboratoire-jean-alexandre-dieudonne-ljad">Laboratoire Jean Alexandre Dieudonné</a>, Université Côte d’Azur, in Nice, France, hosted by <a href="https://math.univ-cotedazur.fr/u/frapetti/">Francesca Rapetti</a>.</p>
 
